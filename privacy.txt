@@ -1,0 +1,22 @@
+PRIVACYRICHTLIJNEN – ZEHRA DE REGT
+
+Deze website is een persoonlijke portfolio- en informatiewebsite.
+
+Gegevens
+- De website bevat geen contactformulier, accountregistratie of gebruikersprofielen.
+- De website vraagt bezoekers niet om gegevens in te vullen.
+- Er is geen eigen trackingcode of bezoekersregistratie toegevoegd.
+
+Contact
+- De e-mail- en telefoonlinks openen de bijhorende toepassing op het toestel van de bezoeker.
+- Als een bezoeker zelf contact opneemt, worden de gegevens in dat bericht verwerkt via de gebruikte e-mail- of telefoondienst.
+
+Afbeeldingen
+- De projectafbeeldingen zijn afkomstig uit mijn eigen visitekaartje/ontwerpen.
+- Foto's van het werkveldbezoek voeg ik later zelf toe.
+- Voor nieuw extern materiaal vermeld ik de bron in de README.
+
+Externe diensten
+- De lettertypes Pinyon Script en Crimson Pro worden geladen via Google Fonts. De browser maakt hiervoor verbinding met Google.
+
+Deze privacytekst wordt aangepast als de website nieuwe functies of externe diensten krijgt.

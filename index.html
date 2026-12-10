@@ -1,10 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="De persoonlijke website van Zehra de Regt, student Digitale Vormgeving aan PXL.">
+  <title>Zehra de Regt | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-<h1>Welkom op mijn website!</h1>
+  <header class="site-header">
+    <a class="brand" href="index.html">Zehra de Regt</a>
+    <button class="menu-toggle" type="button" aria-label="Navigatie openen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Hoofdnavigatie">
+      <a class="active" href="index.html">Home</a>
+      <a href="werkveldbezoek.html">Werkveldbezoek</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <section class="intro-panel">
+      <div class="section-title"><span class="star" aria-hidden="true">✦</span><h1>Over mezelf</h1></div>
+      <p>Ik ben Zehra. Ik heb een passie voor grafisch ontwerp. Ik heb al wat ervaring met graphic design, waar ik vooral in mijn vrije tijd mee bezig ben. Ik ben iemand die graag experimenteert met kleuren, typografie en composities, en ik hou er ook van om verschillende stijlen te ontdekken.</p>
+      <a class="inline-link" href="portfolio.html">Meer over mij <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="projects-panel">
+      <div class="section-title"><span class="star" aria-hidden="true">✦</span><h2>Mijn projecten</h2></div>
+      <div class="project-grid">
+        <a class="mini-project" href="portfolio.html#project-1">
+          <img src="images/projecten/project-01.png" alt="Grafisch ontwerp met verschillende promotionele ontwerpen">
+          <span class="project-category">Graphic Design</span>
+          <span>Photoshop</span>
+          <em>Nep marketing design</em>
+        </a>
+        <a class="mini-project" href="portfolio.html#project-2">
+          <img src="images/projecten/project-02.png" alt="Kleurrijk smoothie-ontwerp">
+          <span class="project-category">Graphic Design</span>
+          <span>Photoshop</span>
+          <em>Opdracht Graphic Design</em>
+        </a>
+        <a class="mini-project" href="portfolio.html#project-3">
+          <img src="images/projecten/project-03.jpeg" alt="Zwart-wit fan edit ontwerp">
+          <span class="project-category">Graphic Design</span>
+          <span>Photoshop</span>
+          <em>Fan Edit</em>
+        </a>
+      </div>
+      <a class="inline-link" href="portfolio.html">Bekijk alle projecten <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="contact-panel">
+      <div class="section-title"><span class="star" aria-hidden="true">✦</span><h2>Contacteer mij</h2></div>
+      <ul class="contact-list">
+        <li>E-mail: <a href="mailto:zehra.deregt@student.pxl.be">zehra.deregt@student.pxl.be</a></li>
+        <li>Telefoonnummer: <a href="tel:+32489634574">+32 489 63 45 74</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span class="current-year"></span> Zehra de Regt</span>
+    <a href="privacy.txt">Privacy</a>
+  </footer>
 </body>
 </html>
